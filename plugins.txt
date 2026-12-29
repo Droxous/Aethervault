@@ -1,0 +1,4 @@
+# One GitHub repository per line, as Owner/Name.
+# Its newest release needs a repo.json with the plugin's entry and a latest.zip.
+Droxous/FFXIV-ADDON
+Droxous/FFXIV-NAV

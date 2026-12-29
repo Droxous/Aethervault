@@ -1,0 +1,32 @@
+# Looks for new plugin releases every hour and when plugins.txt changes.
+name: Update the list
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+concurrency:
+  group: update
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest -v
+      - run: python3 update.py
+      - name: Save the list if it changed
+        run: |
+          git add repo.json README.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Update the plugin list'
+          git push
