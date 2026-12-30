@@ -6,3 +6,4 @@ Droxous/JunkAway
 Droxous/TirelessDuty
 Droxous/TirelessBoss
 Droxous/TirelessCombat
+Droxous/TirelessShopper
