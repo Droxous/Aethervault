@@ -163,7 +163,7 @@
     "Author": "Droxous",
     "Name": "Tireless Combat",
     "InternalName": "TirelessCombat",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.4.0.0",
     "Description": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Picks enemies by role, fights back, and never pulls more unless you allow it.\n- Automatic, one button, or only suggestions.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessCombat",
@@ -186,12 +186,12 @@
     "LoadPriority": 0,
     "Punchline": "Fights for you: attacks, healing and defensive skills, for every combat job.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/36a3d5668ce2069e7e28bc7e8dc16c0186430881/TirelessCombat/images/icon.png",
-    "LastUpdate": "1798604342",
-    "Changelog": "- Add own rotations for Dragoon and Paladin, a tank defence, and a simulator that compares them"
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.4.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.4.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.4.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/432400b1295b8bafb4e34c1d9e8039aca7b6c398/TirelessCombat/images/icon.png",
+    "LastUpdate": "1798618313",
+    "Changelog": "- Correct a note about Dark Knight\n- Version 0.4.0.0: results for all jobs, and for healing\n- Healers put up a barrier before announced hits, and heal a little earlier\n- Astrologian, Bard, Machinist and Dancer, and healers that heal on their own\n- Rotations for Monk, Ninja, Samurai, Reaper, Viper, Black Mage, Summoner, Red Mage and Pictomancer, and the attacks and heals of White Mage, Scholar and Sage\n- List the rotations one below the other\n- Give Warrior, Dark Knight and Gunbreaker their own rotations and defence\n- Let one place play all own rotations, and let the simulator play the old rotation of every job"
   },
   {
     "Author": "Droxous",
