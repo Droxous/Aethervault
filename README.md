@@ -23,7 +23,7 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud turned on.
 | [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.9.0.0 | Navigation that gets itself unstuck, made for Tireless. |
 | [JunkAway](https://github.com/Droxous/JunkAway) | 1.2.1.0 | Sell, list, toss and organize your inventory without losing anything you care about. |
 | [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.3.0.0 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
-| [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.1.0.0 | Everything Boss Mod does, and it gets you out of the circle. |
+| [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.1.1.0 | Everything Boss Mod does, and it gets you out of the circle. |
 <!-- /plugins -->
 
 Setup and help for each plugin are on its own page. Please report problems there too.
