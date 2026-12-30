@@ -96,7 +96,7 @@
     "Author": "Droxous",
     "Name": "Tireless Duty",
     "InternalName": "TirelessDuty",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.5.0.1",
     "Description": "Goes through your duties: with NPCs, with an unrestricted party, with several of your own characters, or with other players through the Duty Finder.\n\n- Queues for duties and roulettes, checks what comes up and accepts it.\n- Plays dungeons along a path, follows the tank in real parties, and learns the path while it does.\n- Works through a list of duties, or all of today's roulette bonuses, and stops when you want.\n- Trust, squadrons, variant dungeons, the Hall of the Novice and the Crucible of the Unbroken.\n- Repairs, gear, materia, desynthesis, deliveries, retainers and more in between.\n- Walks with Tireless Navigation, runs duties for Tireless, and lets JunkAway tidy up in between.\n\nThis version is new and has not been tested in the running game yet. Stay with it, and start with Duty Support.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessDuty",
@@ -120,12 +120,12 @@
     "LoadPriority": 0,
     "Punchline": "Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/5865e6faf98de28b7bb1a06ca416ca313c772564/TirelessDuty/images/icon.png",
-    "LastUpdate": "1798618159",
-    "Changelog": "- Version 0.5.0.0\n- Keep runs going when something fails, and sell with JunkAway as a chore\n- Release notes: find the last release by its files when its tag is not in the history [skip ci]"
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.1/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.1/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/download/v0.5.0.1/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/9cc8dd0ea40f39c2136f93175ade9622c2369ae5/TirelessDuty/images/icon.png",
+    "LastUpdate": "1798631234",
+    "Changelog": "- Stay with the NPCs, and join their fights"
   },
   {
     "Author": "Droxous, based on Boss Mod by veyn, xan and contributors",
