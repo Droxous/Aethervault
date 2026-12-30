@@ -96,7 +96,7 @@
     "Author": "Droxous",
     "Name": "Tireless Duty",
     "InternalName": "TirelessDuty",
-    "AssemblyVersion": "0.3.0.0",
+    "AssemblyVersion": "0.3.0.1",
     "Description": "Goes through your duties: with NPCs, with an unrestricted party, with several of your own characters, or with other players through the Duty Finder.\n\n- Queues for duties and roulettes, checks what comes up and accepts it.\n- Plays dungeons along a path, follows the tank in real parties, and learns the path while it does.\n- Works through a list of duties, or all of today's roulette bonuses, and stops when you want.\n- Trust, squadrons, variant dungeons, the Hall of the Novice and the Crucible of the Unbroken.\n- Repairs, gear, materia, desynthesis, deliveries, retainers and more in between.\n- Walks with Tireless Navigation, runs duties for Tireless, and lets JunkAway tidy up in between.\n\nThis version is new and has not been tested in the running game yet. Stay with it, and start with Duty Support.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessDuty",
@@ -123,9 +123,9 @@
     "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/2d9f703c03ff28734c4b8eb3771b8ed12bdcb372/TirelessDuty/images/icon.png",
-    "LastUpdate": "1798598614",
-    "Changelog": "- Never reset a save that may have changed, and fix what else a review found in deep dungeons and lessons\n- Put the job back on when crafting in the queue is stopped\n- Add German, French, Spanish and Japanese\n- Fix what two reviews found in goals, shopping, queueing and learning\n- Play every lesson of the Hall of the Novice without a path\n- Clear deep dungeons floor by floor\n- Describe the new features and start version 0.3\n- Show the plugin in other languages\n- Queue for several duties at once, use the time in the queue, and lead strangers with more care\n- Add goals, a page for the week, faster leveling and gear for the next dungeon\n- Add a Party Finder page that watches for a fitting party and joins it on a click\n- Learn from defeats, get past places without a way, and add a check with a test run"
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/07f83708fd3b1f41845605db08442ddc483fe16b/TirelessDuty/images/icon.png",
+    "LastUpdate": "1798599602",
+    "Changelog": "- Fight with Tireless Combat, and get control back when it is lost"
   },
   {
     "Author": "Droxous, based on Boss Mod by veyn, xan and contributors",
@@ -163,8 +163,8 @@
     "Author": "Droxous",
     "Name": "Tireless Shopper",
     "InternalName": "TirelessShopper",
-    "AssemblyVersion": "0.1.0.0",
-    "Description": "Finds who sells an item, goes there with Tireless Navigation, buys the right amount and closes the shop again.\n\n- Gil, company seals, tomestones, scrips, hunt currencies, MGP, PvP, bicolor gemstones, Firmament, Cosmocredits and Occult Crescent.\n- Shopping lists with a preview of cost, vendors and order.\n- Counts your bags before and after each purchase, so nothing is bought twice.\n- Keeps a minimum of each currency, with an optional limit per trip.\n- Every wait has a time limit, and when it gives up it says why.\n- Buys for Tireless without any setup.\n\nThis version is new and has not been tested in the running game yet. Start with one cheap item for gil.",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "Finds who sells an item, goes there with Tireless Navigation, buys the right amount and closes the shop again.\n\n- Gil, company seals, tomestones, scrips, hunt currencies, MGP, PvP, bicolor gemstones, Firmament, Cosmocredits, Occult Crescent, and tokens such as those from raids.\n- Uses another currency when the one that another plugin asks for doesn't work out.\n- Shopping lists with a preview of cost, vendors and order.\n- Counts your bags before and after each purchase, so nothing is bought twice.\n- Keeps a minimum of each currency, with an optional limit per trip.\n- Every wait has a time limit, and when it gives up it says why.\n- Buys for Tireless without any setup.\n\nThis version is new and has not been tested in the running game yet. Start with one cheap item for gil.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessShopper",
     "Tags": [
@@ -190,8 +190,8 @@
     "DownloadLinkInstall": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessShopper/fb0f7cbe826b9864a3b92c971d97ca9342c27085/TirelessShopper/images/icon.png",
-    "LastUpdate": "1798599507",
-    "Changelog": "The first version."
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessShopper/0301908b1e37df128de5029b74bf932dd4962789/TirelessShopper/images/icon.png",
+    "LastUpdate": "1798599867",
+    "Changelog": "- Trade in tokens, and use another currency when the one asked for doesn't work out"
   }
 ]
