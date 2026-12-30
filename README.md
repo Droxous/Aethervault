@@ -24,6 +24,7 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud turned on.
 | [JunkAway](https://github.com/Droxous/JunkAway) | 1.2.1.0 | Sell, list, toss and organize your inventory without losing anything you care about. |
 | [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.3.0.0 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
 | [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.1.1.0 | Everything Boss Mod does, and it gets you out of the circle. |
+| [Tireless Shopper](https://github.com/Droxous/TirelessShopper) | 0.1.0.0 | Buys what you need from the game's vendors, and counts your bags to be sure. |
 <!-- /plugins -->
 
 Setup and help for each plugin are on its own page. Please report problems there too.

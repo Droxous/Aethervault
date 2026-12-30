@@ -158,5 +158,40 @@
     "IsHide": false,
     "IsTestingExclusive": false,
     "DownloadCount": 0
+  },
+  {
+    "Author": "Droxous",
+    "Name": "Tireless Shopper",
+    "InternalName": "TirelessShopper",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Finds who sells an item, goes there with Tireless Navigation, buys the right amount and closes the shop again.\n\n- Gil, company seals, tomestones, scrips, hunt currencies, MGP, PvP, bicolor gemstones, Firmament, Cosmocredits and Occult Crescent.\n- Shopping lists with a preview of cost, vendors and order.\n- Counts your bags before and after each purchase, so nothing is bought twice.\n- Keeps a minimum of each currency, with an optional limit per trip.\n- Every wait has a time limit, and when it gives up it says why.\n- Buys for Tireless without any setup.\n\nThis version is new and has not been tested in the running game yet. Start with one cheap item for gil.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Droxous/TirelessShopper",
+    "Tags": [
+      "shop",
+      "vendor",
+      "buy",
+      "currency",
+      "tomestone",
+      "scrip",
+      "list"
+    ],
+    "CategoryTags": [
+      "inventory",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Buys what you need from the game's vendors, and counts your bags to be sure.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessShopper/releases/latest/download/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessShopper/fb0f7cbe826b9864a3b92c971d97ca9342c27085/TirelessShopper/images/icon.png",
+    "LastUpdate": "1798599507",
+    "Changelog": "The first version."
   }
 ]
