@@ -126,5 +126,37 @@
     "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/268b1b3e7b865fee06721a5a1c8c1ed986f8e15a/TirelessDuty/images/icon.png",
     "LastUpdate": "1798595330",
     "Changelog": "- Add settings by command, queueing only, and chores for full bags\n- Add leveling of all jobs, the role in need, a daily start, messages, loot, unlocks and a log"
+  },
+  {
+    "Author": "Droxous, based on Boss Mod by veyn, xan and contributors",
+    "Name": "Tireless Boss",
+    "InternalName": "TirelessBoss",
+    "AssemblyVersion": "1.0.0.0",
+    "Description": "Boss fight radar, rotations, cooldown plans and automatic movement, based on Boss Mod.\n\nOn top of that it watches how long you have until a mechanic hits. While you run from one, it holds everything that would turn you back to the boss or root you, on every job, and starts attacking again the moment you are safe. It steps out of the circle when time runs out and back in afterwards, learns the shapes of unknown attacks, warns about head markers and tells you what killed you.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Droxous/TirelessBoss",
+    "Tags": [
+      "boss",
+      "mechanics",
+      "radar",
+      "rotation",
+      "combat"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "IconUrl": "https://github.com/Droxous/TirelessBoss/releases/latest/download/icon.png",
+    "Punchline": "Everything Boss Mod does, and it gets you out of the circle.",
+    "AcceptsFeedback": true,
+    "Changelog": "The first version, based on Boss Mod 7.5.8.30. Not tested in the game yet.\n\n- Survival: While you leave a mechanic, attacks that would turn you back, root you or take too long to cast wait, on every job.\n- Survival: Steps just outside of the area when time runs out and goes back in when it is over. Uses Sprint, movement skills or a defensive skill if walking isn't enough.\n- Detection: Knows and learns the shapes of attacks in fights without a module, predicts attacks that move in steps, reads head markers, and avoids attacks that a module doesn't know.\n- Death recap: Shows what killed you and what would have helped.\n- Window: A new one in the look of the other Tireless plugins, and a small status window in combat.\n- Commands: `/tboss`. `/vbm` and `/vbmai` work too, unless Boss Mod is using them.\n- Settings: Copied from Boss Mod on the first start.\n- Replays are no longer uploaded.",
+    "LastUpdate": "1798595382",
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessBoss/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessBoss/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessBoss/releases/latest/download/latest.zip",
+    "IsHide": false,
+    "IsTestingExclusive": false,
+    "DownloadCount": 0
   }
 ]
