@@ -20,8 +20,9 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud turned on.
 | Plugin | Version | What it does |
 |---|---|---|
 | [Tireless](https://github.com/Droxous/FFXIV-ADDON) | 17.24.0.1 | Does quests, dungeons and daily activities for you, and keeps going when something fails. |
-| [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.7.0.0 | Navigation that gets itself unstuck, made for Tireless. |
+| [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.8.0.0 | Navigation that gets itself unstuck, made for Tireless. |
 | [JunkAway](https://github.com/Droxous/JunkAway) | 1.1.2.0 | Sell, list, toss and organize your inventory without losing anything you care about. |
+| [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.1.0.0 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
 <!-- /plugins -->
 
 Setup and help for each plugin are on its own page. Please report problems there too.

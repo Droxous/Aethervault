@@ -34,7 +34,7 @@
     "Author": "Droxous, based on MappingTheRealm by Knightmore",
     "Name": "Tireless Navigation",
     "InternalName": "TirelessNavigation",
-    "AssemblyVersion": "2.7.0.0",
+    "AssemblyVersion": "2.8.0.0",
     "Description": "Takes your character anywhere on foot, mounted or flying, and gets itself unstuck. Type /tln to open it. Based on MappingTheRealm by Knightmore (Puni.sh), which began as a fork of vnavmesh by Andrew Gilewsky (awgil). Other plugins reach it through the same calls as MappingTheRealm, so do not run it together with the original.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/FFXIV-NAV",
@@ -45,9 +45,9 @@
     "LoadPriority": 0,
     "IconUrl": "https://github.com/Droxous/FFXIV-NAV/releases/latest/download/icon.png",
     "Punchline": "Navigation that gets itself unstuck, made for Tireless.",
-    "Changelog": "Not tested in the game yet. How the character moves is the same as before.\n\n- Commands: `/tln` replaces `/mtr`, for example `/tln stop` or `/tln flag`. `/tirelessnavigation` does the same. `/mtr` and `/mappingtherealm` are gone, so change macros that use them.\n- Names: Menus and the server info bar say TLN, and messages say Tireless Navigation, instead of MTR.\n- Settings: A new installation starts with its own settings and no longer copies those of MappingTheRealm. Your settings and saved addresses in Tireless Navigation stay as they are.\n- For other plugins: The `MappingTheRealm.*` calls are unchanged. Tireless needs version 17.23.0.0 or newer to find the new command.",
+    "Changelog": "These were tested in simulation or not at all, but not in the game yet, so stay nearby at first.\n\n- Planning: Every search and every trip now has a time limit: 10 seconds for a search in the air, 15 for one on the ground, 90 for a whole trip and 40 for a trip that starts in the air. Waiting for the map of a zone to be built does not count. At the limit the trip ends and says where the time went.\n- Planning: When a trip starts in the air and no flight gets to the target, such as an NPC in a building, it lands on the way and walks in. If it finds no route at all, it lands and plans again from the ground.\n- Problem report: Planning that takes longer than 15 seconds is recorded with the zone, the start, the goal, which part was running and for how long.\n- Getting unstuck: After three failures in one place, also over several moves, it leaves in another way. Where it can fly, it mounts, flies past the place and lands behind it. Otherwise it walks away in another direction each time, with a jump when nothing is free.\n- Getting unstuck: A place is now remembered even when the character cannot walk back from it, and the report says why it could not.\n- Getting unstuck: When the way back is short, it goes on over free ground from the second time on, so the new route has room to pass farther away.",
     "AcceptsFeedback": true,
-    "LastUpdate": "1798586458",
+    "LastUpdate": "1798594363",
     "DownloadLinkInstall": "https://github.com/Droxous/FFXIV-NAV/releases/latest/download/latest.zip",
     "DownloadLinkUpdate": "https://github.com/Droxous/FFXIV-NAV/releases/latest/download/latest.zip",
     "DownloadLinkTesting": "https://github.com/Droxous/FFXIV-NAV/releases/latest/download/latest.zip",
@@ -91,5 +91,40 @@
     "IconUrl": "https://raw.githubusercontent.com/Droxous/JunkAway/834ace2ad8021bbd163cb1c01d7038476c92481c/JunkAway/images/icon.png",
     "LastUpdate": "1798590966",
     "Changelog": "- Fix: One fake cheap listing could make a valuable item look like vendor junk. Such items now stay with you.\n- Fix: \"Always list\" rules no longer follow a fake cheap listing down to almost nothing.\n- Fix: The sell, list, deliver and desynth commands ask first, just like the buttons do.\n- Fix: Commands work with your current items, even if the window has not been open.\n- Fix: Unticked items stay unticked when organizing moves them.\n- Fix: Runs tell you at the end when market slots ran out or prices were fine already.\n- Fix: Practice runs no longer push real sales out of the history.\n- Fix: Long messages, and buttons above windows at the top of the screen, are no longer cut off.\n"
+  },
+  {
+    "Author": "Droxous",
+    "Name": "Tireless Duty",
+    "InternalName": "TirelessDuty",
+    "AssemblyVersion": "0.1.0.0",
+    "Description": "Goes through your duties: with NPCs, with an unrestricted party, with several of your own characters, or with other players through the Duty Finder.\n\n- Queues for duties and roulettes, checks what comes up and accepts it.\n- Plays dungeons along a path, follows the tank in real parties, and learns the path while it does.\n- Works through a list of duties, or all of today's roulette bonuses, and stops when you want.\n- Trust, squadrons, variant dungeons, the Hall of the Novice and the Crucible of the Unbroken.\n- Repairs, gear, materia, desynthesis, deliveries, retainers and more in between.\n- Walks with Tireless Navigation, runs duties for Tireless, and lets JunkAway tidy up in between.\n\nThis version is new and has not been tested in the running game yet. Stay with it, and start with Duty Support.",
+    "ApplicableVersion": "any",
+    "RepoUrl": "https://github.com/Droxous/TirelessDuty",
+    "Tags": [
+      "duty",
+      "dungeon",
+      "trial",
+      "raid",
+      "roulette",
+      "queue",
+      "path"
+    ],
+    "CategoryTags": [
+      "duty",
+      "utility"
+    ],
+    "DalamudApiLevel": 15,
+    "LoadRequiredState": 0,
+    "LoadSync": false,
+    "CanUnloadAsync": false,
+    "LoadPriority": 0,
+    "Punchline": "Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties.",
+    "AcceptsFeedback": true,
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/latest/download/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/39cbb32f9d85d0db87246e35d7eab51fd5e711f1/TirelessDuty/images/icon.png",
+    "LastUpdate": "1798594345",
+    "Changelog": "The first version."
   }
 ]
