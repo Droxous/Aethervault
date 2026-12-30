@@ -22,9 +22,9 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud turned on.
 | [Tireless](https://github.com/Droxous/FFXIV-ADDON) | 17.29.0.0 | Does quests, dungeons and daily activities for you, and keeps going when something fails. |
 | [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.9.1.0 | Navigation that gets itself unstuck, made for Tireless. |
 | [JunkAway](https://github.com/Droxous/JunkAway) | 1.2.1.0 | Sell, list, toss and organize your inventory without losing anything you care about. |
-| [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.3.0.1 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
+| [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.3.0.2 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
 | [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.2.0.0 | Everything Boss Mod does, and it gets you out of the circle. |
-| [Tireless Combat](https://github.com/Droxous/TirelessCombat) | 0.1.0.0 | Fights for you: attacks, healing and defensive skills, for every combat job. |
+| [Tireless Combat](https://github.com/Droxous/TirelessCombat) | 0.2.0.0 | Fights for you: attacks, healing and defensive skills, for every combat job. |
 | [Tireless Shopper](https://github.com/Droxous/TirelessShopper) | 0.2.0.0 | Buys what you need from the game's vendors, and counts your bags to be sure. |
 <!-- /plugins -->
 

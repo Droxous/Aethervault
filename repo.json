@@ -96,7 +96,7 @@
     "Author": "Droxous",
     "Name": "Tireless Duty",
     "InternalName": "TirelessDuty",
-    "AssemblyVersion": "0.3.0.1",
+    "AssemblyVersion": "0.3.0.2",
     "Description": "Goes through your duties: with NPCs, with an unrestricted party, with several of your own characters, or with other players through the Duty Finder.\n\n- Queues for duties and roulettes, checks what comes up and accepts it.\n- Plays dungeons along a path, follows the tank in real parties, and learns the path while it does.\n- Works through a list of duties, or all of today's roulette bonuses, and stops when you want.\n- Trust, squadrons, variant dungeons, the Hall of the Novice and the Crucible of the Unbroken.\n- Repairs, gear, materia, desynthesis, deliveries, retainers and more in between.\n- Walks with Tireless Navigation, runs duties for Tireless, and lets JunkAway tidy up in between.\n\nThis version is new and has not been tested in the running game yet. Stay with it, and start with Duty Support.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessDuty",
@@ -120,12 +120,12 @@
     "LoadPriority": 0,
     "Punchline": "Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.1/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.1/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.1/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/07f83708fd3b1f41845605db08442ddc483fe16b/TirelessDuty/images/icon.png",
-    "LastUpdate": "1798599602",
-    "Changelog": "- Fight with Tireless Combat, and get control back when it is lost"
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.2/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.2/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessDuty/releases/download/v0.3.0.2/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessDuty/567a3b34da667e6f17fc8713c812372b444c113c/TirelessDuty/images/icon.png",
+    "LastUpdate": "1798601955",
+    "Changelog": "- Wait while the navigation looks for a way, and then try others"
   },
   {
     "Author": "Droxous, based on Boss Mod by veyn, xan and contributors",
@@ -163,8 +163,8 @@
     "Author": "Droxous",
     "Name": "Tireless Combat",
     "InternalName": "TirelessCombat",
-    "AssemblyVersion": "0.1.0.0",
-    "Description": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
+    "AssemblyVersion": "0.2.0.0",
+    "Description": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Picks enemies by role, fights back, and never pulls more unless you allow it.\n- Automatic, one button, or only suggestions.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessCombat",
     "Tags": [
@@ -186,12 +186,12 @@
     "LoadPriority": 0,
     "Punchline": "Fights for you: attacks, healing and defensive skills, for every combat job.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.1.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.1.0.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/d551b0793f657100dfc33e58c41574dead42a59b/TirelessCombat/images/icon.png",
-    "LastUpdate": "1798600866",
-    "Changelog": "The first version."
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/8507a8f151dce7db485512221fc45b64a5c611f3/TirelessCombat/images/icon.png",
+    "LastUpdate": "1798601934",
+    "Changelog": "- Pick enemies by role, fight back, walk up to them, and show suggestions"
   },
   {
     "Author": "Droxous",
