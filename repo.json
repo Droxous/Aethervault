@@ -163,7 +163,7 @@
     "Author": "Droxous",
     "Name": "Tireless Combat",
     "InternalName": "TirelessCombat",
-    "AssemblyVersion": "0.5.0.0",
+    "AssemblyVersion": "0.6.0.0",
     "Description": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Picks enemies by role, fights back, and never pulls more unless you allow it.\n- Automatic, one button, or only suggestions.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessCombat",
@@ -186,12 +186,12 @@
     "LoadPriority": 0,
     "Punchline": "Fights for you: attacks, healing and defensive skills, for every combat job.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.5.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.5.0.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/b80e500eaf9184d6811a74b7889fa36d3c240909/TirelessCombat/images/icon.png",
-    "LastUpdate": "1798629908",
-    "Changelog": "- Version 0.5.0.0: results for all jobs again, now with Blue Mage and Beastmaster\n- Healers keep the shield for everybody until there is enough mana for it\n- Own rotations for Blue Mage and Beastmaster, and healers save mana in long fights\n- Try it out in the window, value of missing skills, and no job gets stuck after a skipped quest\n- Readme and comparison list say what is built\n- Fight plan, report after each fight, learning from fights, emergency button, pull check, tank swap, and food, potions and limit break if you turn them on"
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.6.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.6.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/14e4c01e925421a17748af0024a30cb5115b9871/TirelessCombat/images/icon.png",
+    "LastUpdate": "1798639518",
+    "Changelog": "- 0.6.0.0: results for heal buttons, countdown and openers\n- Own heal buttons, start with a countdown, and the first burst together with the group"
   },
   {
     "Author": "Droxous",
