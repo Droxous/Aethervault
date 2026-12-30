@@ -5,3 +5,4 @@ Droxous/FFXIV-NAV
 Droxous/JunkAway
 Droxous/TirelessDuty
 Droxous/TirelessBoss
+Droxous/TirelessCombat
