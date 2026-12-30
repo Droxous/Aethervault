@@ -163,7 +163,7 @@
     "Author": "Droxous",
     "Name": "Tireless Combat",
     "InternalName": "TirelessCombat",
-    "AssemblyVersion": "0.2.0.0",
+    "AssemblyVersion": "0.3.0.0",
     "Description": "Fights for you, or puts a whole rotation on one button.\n\n- Every combat job, the base classes and the limited jobs.\n- Picks enemies by role, fights back, and never pulls more unless you allow it.\n- Automatic, one button, or only suggestions.\n- Works with Tireless Boss, which moves the character and knows the mechanics.\n- Tireless and Tireless Duty can use it for their fights.\n\nThe rotations started from Wrath Combo by Team Wrath.\n\nThis version is new and has not been tested in the running game yet. Start at a training dummy.",
     "ApplicableVersion": "any",
     "RepoUrl": "https://github.com/Droxous/TirelessCombat",
@@ -186,12 +186,12 @@
     "LoadPriority": 0,
     "Punchline": "Fights for you: attacks, healing and defensive skills, for every combat job.",
     "AcceptsFeedback": true,
-    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
-    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.2.0.0/latest.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/8507a8f151dce7db485512221fc45b64a5c611f3/TirelessCombat/images/icon.png",
-    "LastUpdate": "1798601934",
-    "Changelog": "- Pick enemies by role, fight back, walk up to them, and show suggestions"
+    "DownloadLinkInstall": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkUpdate": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
+    "DownloadLinkTesting": "https://github.com/Droxous/TirelessCombat/releases/download/v0.3.0.0/latest.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Droxous/TirelessCombat/36a3d5668ce2069e7e28bc7e8dc16c0186430881/TirelessCombat/images/icon.png",
+    "LastUpdate": "1798604342",
+    "Changelog": "- Add own rotations for Dragoon and Paladin, a tank defence, and a simulator that compares them"
   },
   {
     "Author": "Droxous",
