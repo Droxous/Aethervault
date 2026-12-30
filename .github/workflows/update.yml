@@ -1,9 +1,9 @@
-# Looks for new plugin releases every hour and when plugins.txt changes.
+# Looks for new plugin releases four times an hour, since GitHub leaves out many of the runs, and when plugins.txt changes.
 name: Update the list
 
 on:
   schedule:
-    - cron: '17 * * * *'
+    - cron: '7,22,37,52 * * * *'
   push:
     branches: [ main ]
   workflow_dispatch:

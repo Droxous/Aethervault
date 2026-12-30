@@ -36,4 +36,4 @@ Take the old link out of **Custom Plugin Repositories**, or the plugin shows up 
 
 ---
 
-New releases show up here within about an hour. To add a plugin, put its repository in [`plugins.txt`](plugins.txt).
+New releases show up here within about an hour, often sooner. To add a plugin, put its repository in [`plugins.txt`](plugins.txt).
