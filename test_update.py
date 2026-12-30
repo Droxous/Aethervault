@@ -34,6 +34,12 @@ class UpdateTests(unittest.TestCase):
         plugins, problems = update.collect(["A/One", "B/One"], [], lambda x: [entry("One")])
         self.assertEqual((1, 1), (len(plugins), len(problems)))
 
+    def test_links_lead_to_the_listed_release(self):
+        newest = "https://github.com/a/one/releases/latest/download/latest.zip"
+        found = update.pin([entry("One", DownloadLinkTesting=newest)], "A/One", "v1.2")[0]
+        self.assertEqual("https://github.com/A/One/releases/download/v1.2/latest.zip", found["DownloadLinkTesting"])
+        self.assertEqual("https://x/latest.zip", found["DownloadLinkInstall"])
+
     def test_removed_plugin_leaves_the_list(self):
         plugins, _ = update.collect(["A/Two"], [entry("One", RepoUrl="https://github.com/A/One")], lambda x: [entry("Two")])
         self.assertEqual(["Two"], [x["Name"] for x in plugins])

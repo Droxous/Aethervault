@@ -6,7 +6,8 @@ import urllib.request
 from pathlib import Path
 
 ROOT = Path(__file__).parent
-SOURCE = "https://github.com/{}/releases/latest/download/repo.json"
+NEWEST = "https://github.com/{}/releases/latest/download/"
+SOURCE = NEWEST + "repo.json"
 NEEDED = ("Name", "InternalName", "AssemblyVersion", "DalamudApiLevel", "DownloadLinkInstall", "DownloadLinkUpdate")
 START, END = "<!-- plugins -->", "<!-- /plugins -->"
 
@@ -16,9 +17,33 @@ def sources(text):
     return [line for line in lines if line]
 
 
-def download(source):
-    with urllib.request.urlopen(SOURCE.format(source), timeout=30) as response:
-        return json.loads(response.read().decode("utf-8-sig"))
+class Steps(urllib.request.HTTPRedirectHandler):
+    """Remembers where a link led to."""
+
+    def __init__(self):
+        self.links = []
+
+    def redirect_request(self, request, file, code, message, headers, link):
+        self.links.append(link)
+        return super().redirect_request(request, file, code, message, headers, link)
+
+
+def download(name):
+    steps = Steps()
+    with urllib.request.build_opener(steps).open(SOURCE.format(name), timeout=30) as response:
+        entries = json.loads(response.read().decode("utf-8-sig"))
+    # the first step leads from the newest release to .../releases/download/<tag>/repo.json
+    return pin(entries, name, steps.links[0].split("/releases/download/")[1].split("/")[0])
+
+
+def pin(entries, name, tag):
+    """Links to the release that is listed. Dalamud refuses to install when a link to the newest one already delivers the next version."""
+    newest = NEWEST.format(name).lower()
+    for entry in entries if isinstance(entries, list) else []:
+        for key, link in entry.items():
+            if key.startswith("DownloadLink") and isinstance(link, str) and link.lower().startswith(newest):
+                entry[key] = f"https://github.com/{name}/releases/download/{tag}/{link[len(newest):]}"
+    return entries
 
 
 def check(entries):
