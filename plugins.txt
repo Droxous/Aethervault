@@ -3,3 +3,4 @@
 Droxous/FFXIV-ADDON
 Droxous/FFXIV-NAV
 Droxous/JunkAway
+Droxous/TirelessDuty
