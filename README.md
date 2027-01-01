@@ -19,13 +19,13 @@ You need [XIVLauncher](https://goatcorp.github.io/) with Dalamud turned on.
 <!-- plugins -->
 | Plugin | Version | What it does |
 |---|---|---|
-| [Tireless](https://github.com/Droxous/FFXIV-ADDON) | 17.34.3.0 | Does quests, dungeons and daily activities for you, and keeps going when something fails. |
-| [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.12.2.2 | Navigation that gets itself unstuck, made for Tireless. |
+| [Tireless](https://github.com/Droxous/FFXIV-ADDON) | 17.35.0.0 | Does quests, dungeons and daily activities for you, and keeps going when something fails. |
+| [Tireless Navigation](https://github.com/Droxous/FFXIV-NAV) | 2.13.0.0 | Navigation that gets itself unstuck, made for Tireless. |
 | [JunkAway](https://github.com/Droxous/JunkAway) | 1.8.0.0 | Sell, list, toss and organize your inventory without losing anything you care about. |
-| [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.6.1.0 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
-| [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.6.2.0 | Everything Boss Mod does, and it gets you out of the circle. |
+| [Tireless Duty](https://github.com/Droxous/TirelessDuty) | 0.7.0.0 | Queues for dungeons, trials, raids and roulettes, and plays them with NPCs or real parties. |
+| [Tireless Boss](https://github.com/Droxous/TirelessBoss) | 1.6.3.0 | Everything Boss Mod does, and it gets you out of the circle. |
 | [Tireless Combat](https://github.com/Droxous/TirelessCombat) | 0.6.0.0 | Fights for you: attacks, healing and defensive skills, for every combat job. |
-| [Tireless Shopper](https://github.com/Droxous/TirelessShopper) | 0.5.1.0 | Buys what you need from the game's vendors, and counts your bags to be sure. |
+| [Tireless Shopper](https://github.com/Droxous/TirelessShopper) | 0.5.2.0 | Buys what you need from the game's vendors, and counts your bags to be sure. |
 <!-- /plugins -->
 
 Setup and help for each plugin are on its own page. Please report problems there too.
